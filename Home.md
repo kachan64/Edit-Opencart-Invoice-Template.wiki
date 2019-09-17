@@ -7,3 +7,6 @@ Navigate to:
 `admin/view/template/sale/`
 
 Edit your file and save. Make sure to back it up first as I'm not responsable for file loses.
+
+### Why my changes are not taken effect?
+While editing twig or any theme related files requires you to clear some cache. And you can do so by hitting the cog icon in your dashboard and clear cache.
